@@ -154,5 +154,11 @@
   "label": "Bullish",
   "event_risk": false,
   "price": 26765.0
+ },
+ "2026-11-30": {
+  "score": 18,
+  "label": "Bullish",
+  "event_risk": false,
+  "price": 27101.25
  }
 }
