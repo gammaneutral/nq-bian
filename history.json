@@ -160,5 +160,11 @@
   "label": "Bullish",
   "event_risk": false,
   "price": 27249.0
+ },
+ "2026-12-02": {
+  "score": -12,
+  "label": "Neutral",
+  "event_risk": false,
+  "price": 27269.5
  }
 }
