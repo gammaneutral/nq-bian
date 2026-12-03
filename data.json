@@ -7,42 +7,42 @@
    "name": "Higher-timeframe trend",
    "weight": 3,
    "value": 0,
-   "reason": "NQ 27,302 vs 20d 27,217 / 50d 28,991"
+   "reason": "NQ 27,290 vs 20d 27,159 / 50d 28,924"
   },
   {
    "id": "y10",
    "name": "10Y yield",
    "weight": 3,
    "value": -1,
-   "reason": "10Y 5.05% (+14 bps over 5d)"
+   "reason": "10Y 5.05% (+20 bps over 5d)"
   },
   {
    "id": "fed",
    "name": "Rate expectations (5Y yield)",
    "weight": 2,
    "value": 0,
-   "reason": "5Y 4.89% (-5 bps over 10d)"
+   "reason": "5Y 4.89% (+0 bps over 10d)"
   },
   {
    "id": "vix",
    "name": "VIX / volatility",
    "weight": 2,
    "value": 0,
-   "reason": "VIX 19.7 (-30% over 5d)"
+   "reason": "VIX 20.2 (-25% over 5d)"
   },
   {
    "id": "mega",
    "name": "Mega-cap leadership",
    "weight": 3,
    "value": 1,
-   "reason": "Mega-cap avg +1.6% over 5d"
+   "reason": "Mega-cap avg +1.8% over 5d"
   },
   {
    "id": "dxy",
    "name": "DXY (US dollar)",
    "weight": 1,
    "value": -1,
-   "reason": "DXY 104.73 (+0.9% over 5d)"
+   "reason": "DXY 105.05 (+1.3% over 5d)"
   },
   {
    "id": "brd",
@@ -56,12 +56,12 @@
    "name": "Overnight move",
    "weight": 1,
    "value": -1,
-   "reason": "NQ -0.95% vs prior close"
+   "reason": "NQ -0.46% vs prior close"
   }
  ],
- "updated": "2026-12-02T11:31+00:00",
+ "updated": "2026-12-03T14:19+00:00",
  "events": [],
  "event_risk": false,
- "price": 27301.5,
+ "price": 27289.75,
  "contract": "NQZ2026"
 }

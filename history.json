@@ -166,5 +166,11 @@
   "label": "Neutral",
   "event_risk": false,
   "price": 27301.5
+ },
+ "2026-12-03": {
+  "score": -12,
+  "label": "Neutral",
+  "event_risk": false,
+  "price": 27289.75
  }
 }
