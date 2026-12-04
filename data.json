@@ -7,7 +7,7 @@
    "name": "Higher-timeframe trend",
    "weight": 3,
    "value": -1,
-   "reason": "NQ 26,944 vs 20d 27,186 / 50d 28,855"
+   "reason": "NQ 26,857 vs 20d 27,182 / 50d 28,853"
   },
   {
    "id": "y10",
@@ -28,21 +28,21 @@
    "name": "VIX / volatility",
    "weight": 2,
    "value": 0,
-   "reason": "VIX 20.6 (-13% over 5d)"
+   "reason": "VIX 21.8 (-9% over 5d)"
   },
   {
    "id": "mega",
    "name": "Mega-cap leadership",
    "weight": 3,
    "value": -1,
-   "reason": "Mega-cap avg -3.0% over 5d"
+   "reason": "Mega-cap avg -2.7% over 5d"
   },
   {
    "id": "dxy",
    "name": "DXY (US dollar)",
    "weight": 1,
    "value": -1,
-   "reason": "DXY 104.90 (+0.9% over 5d)"
+   "reason": "DXY 104.92 (+0.9% over 5d)"
   },
   {
    "id": "brd",
@@ -56,16 +56,16 @@
    "name": "Overnight move",
    "weight": 1,
    "value": -1,
-   "reason": "NQ -2.58% vs prior close"
+   "reason": "NQ -2.89% vs prior close"
   }
  ],
- "updated": "2026-12-04T20:12+00:00",
+ "updated": "2026-12-04T21:19+00:00",
  "events": [
   "08:30 ET  Average Hourly Earnings m/m",
   "08:30 ET  Non-Farm Employment Change",
   "08:30 ET  Unemployment Rate"
  ],
  "event_risk": true,
- "price": 26943.75,
+ "price": 26857.25,
  "contract": "NQZ2026"
 }
